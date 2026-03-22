@@ -33,6 +33,6 @@ public class User {
     private String password;
 
     @Field(name = "created_at")
-    private LocalDateTime createdAt = LocalDateTime.now();
+    private final LocalDateTime createdAt = LocalDateTime.now();
 
 }

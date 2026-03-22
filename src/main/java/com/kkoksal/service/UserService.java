@@ -7,7 +7,7 @@ import com.kkoksal.dto.response.RegisterResponse;
 
 public interface UserService {
 
-    public RegisterResponse register(UserRegisterRequest registerRequest);
+    RegisterResponse register(UserRegisterRequest registerRequest);
 
     LoginResponse login(UserLoginRequest loginRequest);
 }
