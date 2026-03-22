@@ -24,7 +24,7 @@ public class TodoItem {
     private String content;
 
     @Field(name = "created_at")
-    private LocalDateTime createdAt = LocalDateTime.now();
+    private final LocalDateTime createdAt = LocalDateTime.now();
 
     @Field("user_id")
     private String userId;
